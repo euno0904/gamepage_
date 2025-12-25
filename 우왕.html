@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>새 웹사이트</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__inner">
+        <p class="eyebrow">Curated Picks</p>
+        <h1>오늘 뭐 하지? 고전 명작 4선</h1>
+        <p>
+          꾸준하게 사랑받는 작품만을 골랐어요.
+          아래 카드에서 마음에 드는 게임을 눌러 상세 정보를 확인해보세요.
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <section class="gallery" id="gallery">
+        <div class="gallery__grid">
+          <button class="game-card" data-game="undertale">
+            <div class="game-card__image">
+              <img src="header.jpg" alt="언더테일 타이틀 아트" />
+            </div>
+            <p class="game-card__title">Undertale</p>
+            <span class="game-card__genre">고전 도트게임</span>
+          </button>
+          <button class="game-card" data-game="witchhouse">
+            <div class="game-card__image">
+              <img src="B.jpg" alt="마녀의 집 일러스트" />
+            </div>
+            <p class="game-card__title">마녀의 집</p>
+            <span class="game-card__genre">호러 쯔꾸르 게임</span>
+          </button>
+          <button class="game-card" data-game="doom">
+            <div class="game-card__image">
+              <img src="둠2016_커버.jpg" alt="둠 커버 아트" />
+            </div>
+            <p class="game-card__title">DOOM (2016)</p>
+            <span class="game-card__genre">FPS 액션</span>
+          </button>
+          <button class="game-card" data-game="sannabi">
+            <div class="game-card__image">
+              <img src="산나비_일러스트.jpg" alt="산나비 일러스트" />
+            </div>
+            <p class="game-card__title">SANABI</p>
+            <span class="game-card__genre">사이버 액션</span>
+          </button>
+        </div>
+
+        <article class="game-detail" id="game-detail" aria-live="polite">
+          <div class="game-detail__placeholder">
+            <p>어떤 게임이 궁금한가요?</p>
+            <small>카드를 클릭하면 추가 이미지와 설명이 표시됩니다.</small>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>정말재밋다.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
